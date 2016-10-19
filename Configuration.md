@@ -1,5 +1,12 @@
 ```javascript
 {
+'double_precision': false,
+'verbose':
+{
+'gpu': true
+},
+'tree': 
+{
 'eta': 0.3,
 'max_depth': 8,
 'gamma': 0.0,
