@@ -1,7 +1,11 @@
 ```javascript
 {
 'objective':0,
+'internals':
+{
 'double_precision': false,
+'compute_overlap': 2 
+}
 'verbose':
 {
 'gpu': true
