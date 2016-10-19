@@ -1,5 +1,6 @@
 ```javascript
 {
+'objective':0,
 'double_precision': false,
 'verbose':
 {
